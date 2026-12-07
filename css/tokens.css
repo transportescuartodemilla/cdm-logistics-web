@@ -1,0 +1,81 @@
+/* ==========================================================================
+   CDM Logistics — Apple-Inspired Minimalist Design Tokens
+   SF Pro Typography · Pure Light / Soft Gray / Pitch Obsidian Contrast
+   ========================================================================== */
+
+:root {
+  /* Apple-Inspired Light Surfaces */
+  --bg-light: #ffffff;
+  --bg-gray: #f5f5f7;
+  --bg-gray-elevated: #fbfbfd;
+
+  /* Apple-Inspired Dark Showcase Surfaces */
+  --bg-dark: #000000;
+  --bg-dark-elevated: #111114;
+  --bg-dark-card: #161619;
+  --bg-dark-card-hover: #1d1d22;
+
+  /* Typography Ink Hierarchy */
+  --ink-primary: #1d1d1f;
+  --ink-secondary: #6e6e73;
+  --ink-tertiary: #86868b;
+  --ink-dark-primary: #f5f5f7;
+  --ink-dark-secondary: #a1a1a6;
+  --ink-dark-tertiary: #6e6e73;
+
+  /* Signature Action & Telemetry Accents */
+  --accent-blue: #0071e3;
+  --accent-blue-hover: #0077ed;
+  --accent-blue-dark: #2997ff;
+  --accent-blue-soft: rgba(0, 113, 227, 0.1);
+  --accent-cdm: #ff5c28;
+  --accent-green: #30d158;
+  --accent-green-ink: #1d8a3a;
+  --accent-whatsapp: #18a957;
+  --accent-whatsapp-hover: #14934b;
+
+  /* Hairline Borders */
+  --border-light: rgba(0, 0, 0, 0.08);
+  --border-light-strong: rgba(0, 0, 0, 0.16);
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-dark-strong: rgba(255, 255, 255, 0.22);
+
+  /* Typography — Native SF Pro on macOS/iOS, Inter fallback everywhere else */
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', sans-serif;
+
+  /* Fluid Monumental Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1.0625rem;  /* 17px — Apple body standard */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.5rem;       /* 24px */
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.25rem);
+  --text-3xl: clamp(2.125rem, 4.2vw, 3.5rem);
+  --text-hero: clamp(2.5rem, 5.8vw, 4.75rem);
+
+  /* Layout */
+  --container-max: 1120px;
+  --container-wide: 1240px;
+  --nav-height: 52px;
+  --mobile-dock-space: 86px;
+
+  /* Apple Bento Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --radius-pill: 9999px;
+
+  /* Subtle Optical Elevation */
+  --shadow-subtle: 0 4px 24px rgba(0, 0, 0, 0.04);
+  --shadow-stage: 0 24px 64px -16px rgba(0, 0, 0, 0.16);
+  --shadow-dock: 0 12px 36px rgba(0, 0, 0, 0.16);
+
+  /* Apple Motion Curves */
+  --ease-apple: cubic-bezier(0.28, 0.11, 0.32, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 640ms;
+}

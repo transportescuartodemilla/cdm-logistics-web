@@ -1,0 +1,1256 @@
+/* ==========================================================================
+   CDM Logistics — Apple-Inspired Sections Architecture
+   Centered Monumental Hero · Bento Grids · Pitch-Black Tech & Map Stages
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Hero Section (Centered Apple Product Launch Composition)
+   -------------------------------------------------------------------------- */
+.hero {
+  background-color: var(--bg-light);
+  padding-top: 3.5rem;
+  padding-bottom: 4.5rem;
+  overflow: clip;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-top: 5.5rem;
+    padding-bottom: 6rem;
+  }
+}
+
+.hero__intro {
+  max-width: 900px;
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink-secondary);
+  margin-bottom: 1.125rem;
+}
+
+.hero__eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-cdm);
+}
+
+.hero__title {
+  max-width: 16ch;
+}
+
+.hero__subtitle {
+  margin-top: 1.35rem;
+  max-width: 48ch;
+  font-size: clamp(1.0625rem, 1.8vw, 1.375rem);
+  line-height: 1.44;
+  letter-spacing: -0.014em;
+  color: var(--ink-secondary);
+}
+
+.hero__actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem 1.5rem;
+}
+
+/* Monumental Cinematic Hero Stage */
+.hero__stage-wrap {
+  margin-top: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .hero__stage-wrap {
+    margin-top: 4rem;
+  }
+}
+
+.hero__stage {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-color: #09090b;
+  box-shadow: var(--shadow-stage);
+  aspect-ratio: 16 / 9;
+  transform: scale(var(--hero-scale, 1));
+  transition: transform 180ms linear;
+  will-change: transform;
+}
+
+.hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero__stage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 56%, rgba(0, 0, 0, 0.56) 100%);
+  pointer-events: none;
+}
+
+.hero__glass-bar {
+  position: relative;
+  margin-top: 0.875rem;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.15rem;
+  border-radius: var(--radius-md);
+  background-color: #161619;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .hero__glass-bar {
+    position: absolute;
+    margin-top: 0;
+    left: 1.75rem;
+    right: 1.75rem;
+    bottom: 1.75rem;
+    padding: 0.95rem 1.4rem;
+    border-radius: var(--radius-pill);
+    background-color: rgba(20, 20, 24, 0.64);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+  }
+}
+
+.hero__glass-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero__glass-meta strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Apple-Style Minimalist Typographic Trust Strip */
+.trust-strip {
+  margin-top: 3.5rem;
+  padding-top: 2.75rem;
+  border-top: 1px solid var(--border-light);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .trust-strip {
+    margin-top: 4.5rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+.trust-metric__val {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  color: var(--ink-primary);
+}
+
+.trust-metric__label {
+  margin-top: 0.45rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   1B. Nuestros Clientes (Apple Minimalist Brand Trust Grid)
+   -------------------------------------------------------------------------- */
+.clients-section {
+  background-color: var(--bg-light);
+  border-top: 1px solid var(--border-light);
+  padding-block: 4.5rem;
+}
+
+@media (min-width: 1024px) {
+  .clients-section {
+    padding-block: 6rem;
+  }
+}
+
+.clients-head {
+  max-width: 680px;
+  margin-inline: auto;
+  text-align: center;
+  margin-bottom: 2.75rem;
+}
+
+.clients-head__title {
+  font-size: var(--text-2xl);
+  letter-spacing: -0.03em;
+}
+
+.clients-head__sub {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  color: var(--ink-secondary);
+}
+
+.clients-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .clients-grid {
+    gap: 1.125rem;
+  }
+}
+
+.client-tile {
+  flex: 1 1 calc(50% - 0.875rem);
+  min-width: 150px;
+  max-width: 256px;
+  min-height: 98px;
+  padding: 1.25rem 1.5rem;
+  border-radius: 20px;
+  background-color: var(--bg-gray);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--dur-fast) var(--ease-apple),
+              border-color var(--dur-fast) var(--ease-apple),
+              transform var(--dur-base) var(--ease-apple),
+              box-shadow var(--dur-base) var(--ease-apple);
+}
+
+@media (min-width: 768px) {
+  .client-tile {
+    flex: 0 1 calc(25% - 1.125rem);
+    min-height: 112px;
+  }
+}
+
+.client-tile:hover {
+  background-color: #ffffff;
+  border-color: var(--border-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-subtle);
+}
+
+.client-logo-img {
+  width: auto;
+  height: auto;
+  max-width: 152px;
+  max-height: 40px;
+  object-fit: contain;
+  display: block;
+}
+
+.client-logo-img--tall {
+  max-height: 54px;
+  max-width: 132px;
+}
+
+.client-logo-img--wide {
+  max-width: 164px;
+  max-height: 36px;
+}
+
+.clients-footnote {
+  margin-top: 2.25rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--ink-tertiary);
+}
+
+/* --------------------------------------------------------------------------
+   2. Servicios & Flota (Apple Soft Gray Canvas + Bento Cards)
+   -------------------------------------------------------------------------- */
+.mile-bento {
+  display: grid;
+  gap: 1.5rem;
+  background-color: var(--bg-light);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-subtle);
+}
+
+@media (min-width: 1024px) {
+  .mile-bento {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: stretch;
+  }
+}
+
+.mile-bento__content {
+  padding: 2rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  .mile-bento__content {
+    padding: 3rem;
+  }
+}
+
+.mile-bento__kicker {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.mile-bento__title {
+  font-size: var(--text-2xl);
+  letter-spacing: -0.03em;
+}
+
+.mile-bento__desc {
+  margin-top: 0.85rem;
+  font-size: 1rem;
+  line-height: 1.58;
+  color: var(--ink-secondary);
+}
+
+.mile-bento__list {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.mile-bullet {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.9375rem;
+  color: var(--ink-primary);
+}
+
+.mile-bullet svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--accent-blue);
+}
+
+.mile-bento__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.mile-bento__media {
+  position: relative;
+  min-height: 280px;
+  background-color: #e8e8ed;
+}
+
+.mile-bento__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Modalidades Operativas — Clean Minimalist 4-Tile Bento */
+.modalities-bento {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .modalities-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .modalities-bento {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.modality-tile {
+  background-color: var(--bg-light);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  transition: transform var(--dur-base) var(--ease-apple);
+}
+
+.modality-tile:hover {
+  transform: translateY(-3px);
+}
+
+.modality-tile__title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--ink-primary);
+  margin-bottom: 0.5rem;
+}
+
+.modality-tile__desc {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Fleet Units Bento (Big Apple Spec Numerals) */
+.fleet-section {
+  margin-top: 5rem;
+}
+
+.fleet-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2.25rem;
+}
+
+@media (min-width: 768px) {
+  .fleet-head {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.fleet-bento {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .fleet-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .fleet-bento {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.unit-tile {
+  background-color: var(--bg-light);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.75rem;
+  transition: transform var(--dur-base) var(--ease-apple),
+              box-shadow var(--dur-base) var(--ease-apple);
+}
+
+.unit-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 44px -16px rgba(0, 0, 0, 0.1);
+}
+
+.unit-tile__tag {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--ink-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.unit-tile__hero-num {
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 3vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--ink-primary);
+}
+
+.unit-tile__hero-num span {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  letter-spacing: -0.01em;
+}
+
+.unit-tile__name {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.unit-tile__use {
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.unit-tile__meta {
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8125rem;
+  color: var(--ink-secondary);
+}
+
+.unit-tile__meta strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   3. Cobertura y Rutas (Pitch-Black Apple Keynote Stage)
+   -------------------------------------------------------------------------- */
+.coverage-stage {
+  position: relative;
+  background:
+    radial-gradient(ellipse 65% 45% at 50% 0%, rgba(0, 113, 227, 0.16) 0%, transparent 70%),
+    #000000;
+}
+
+.coverage-bento {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .coverage-bento {
+    grid-template-columns: 1.12fr 0.88fr;
+  }
+}
+
+.map-bento-card {
+  background-color: var(--bg-dark-card);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  overflow: hidden;
+}
+
+.map-bento-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.map-canvas {
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle at 60% 60%, #141926 0%, #09090c 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1rem;
+}
+
+.corridor-svg {
+  width: 100%;
+  height: auto;
+}
+
+.route-path {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.18);
+  stroke-width: 2;
+  stroke-dasharray: 4 6;
+  transition: stroke var(--dur-base) var(--ease-apple),
+              stroke-width var(--dur-base) var(--ease-apple);
+}
+
+.route-path.is-active {
+  stroke: #2997ff;
+  stroke-width: 3.25;
+  stroke-dasharray: none;
+  filter: drop-shadow(0 0 8px rgba(41, 151, 255, 0.65));
+}
+
+.map-node {
+  cursor: pointer;
+}
+
+.map-node__pulse {
+  fill: rgba(41, 151, 255, 0.22);
+}
+
+.map-node.is-active .map-node__pulse {
+  fill: rgba(255, 92, 40, 0.32);
+}
+
+.map-node__dot {
+  fill: #ffffff;
+  stroke: #000000;
+  stroke-width: 2;
+  transition: fill var(--dur-fast) var(--ease-apple);
+}
+
+.map-node.is-active .map-node__dot,
+.map-node:hover .map-node__dot {
+  fill: #ff5c28;
+}
+
+.map-node__label {
+  fill: #a1a1a6;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.map-node.is-active .map-node__label {
+  fill: #ffffff;
+  font-weight: 700;
+}
+
+.corridor-bar {
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .corridor-bar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.corridor-bar__title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.corridor-bar__meta {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--ink-dark-secondary);
+}
+
+.hubs-stack {
+  display: grid;
+  gap: 0.875rem;
+}
+
+.hub-tile {
+  width: 100%;
+  text-align: left;
+  background-color: var(--bg-dark-card);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.5rem;
+  transition: background-color var(--dur-fast) var(--ease-apple),
+              border-color var(--dur-fast) var(--ease-apple);
+}
+
+.hub-tile:hover {
+  background-color: var(--bg-dark-card-hover);
+}
+
+.hub-tile.is-active {
+  background-color: var(--bg-dark-card-hover);
+  border-color: var(--accent-blue-dark);
+}
+
+.hub-tile__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.hub-tile__city {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.hub-tile__desc {
+  margin-top: 0.45rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-dark-secondary);
+}
+
+.national-strip {
+  margin-top: 1.25rem;
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--radius-lg);
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-dark);
+}
+
+.national-strip__label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-dark-secondary);
+  margin-bottom: 0.85rem;
+}
+
+.route-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   4. Tecnología y Rastreo (Dark Obsidian + Studio Showcase + Live Console)
+   -------------------------------------------------------------------------- */
+.tech-stage {
+  background-color: #08080a;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tech-bento {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .tech-bento {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+.tech-studio-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--border-dark);
+  background-color: #050507;
+  min-height: 260px;
+}
+
+@media (min-width: 1024px) {
+  .tech-studio-card {
+    grid-column: span 7;
+    min-height: 360px;
+  }
+}
+
+.tech-studio-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tech-studio-card__overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1.75rem;
+  background: linear-gradient(180deg, rgba(5, 5, 7, 0) 0%, rgba(5, 5, 7, 0.88) 100%);
+}
+
+.tech-studio-card__overlay h3 {
+  font-size: 1.375rem;
+}
+
+.tech-studio-card__overlay p {
+  margin-top: 0.35rem;
+  font-size: 0.9375rem;
+}
+
+.tech-pillars {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .tech-pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .tech-pillars {
+    grid-column: span 5;
+    grid-template-columns: 1fr;
+  }
+}
+
+.tech-mini-card {
+  background-color: var(--bg-dark-card);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tech-mini-card__title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.tech-mini-card__desc {
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-dark-secondary);
+}
+
+.tech-bottom-row {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .tech-bottom-row {
+    grid-column: span 12;
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+.tech-admin-stack {
+  display: grid;
+  gap: 1.25rem;
+}
+
+/* Apple-Style Live Telemetry & POD Console */
+.tracking-console {
+  background: linear-gradient(180deg, #17171b 0%, #111114 100%);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem;
+}
+
+.tracking-console__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.tracking-search {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.15rem;
+}
+
+.tracking-search__input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-dark-strong);
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  font-size: 0.875rem;
+}
+
+.tracking-search__input::placeholder {
+  color: var(--ink-dark-tertiary);
+}
+
+.tracking-search__input:focus {
+  outline: none;
+  border-color: var(--accent-blue-dark);
+}
+
+.tracking-samples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+}
+
+.tracking-samples__label {
+  font-size: var(--text-xs);
+  color: var(--ink-dark-tertiary);
+}
+
+.sample-chip {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.32rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.07);
+  color: var(--ink-dark-primary);
+  border: 1px solid transparent;
+  transition: background-color var(--dur-fast) var(--ease-apple);
+}
+
+.sample-chip:hover,
+.sample-chip.is-active {
+  background-color: var(--accent-blue);
+  color: #ffffff;
+}
+
+.shipment-sheet {
+  margin-top: 1.25rem;
+  padding: 1.35rem;
+  border-radius: var(--radius-lg);
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  gap: 1.25rem;
+}
+
+.shipment-sheet__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.shipment-sheet__folio {
+  font-size: var(--text-xs);
+  color: var(--ink-dark-secondary);
+}
+
+.shipment-sheet__route {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-top: 0.15rem;
+}
+
+.shipment-sheet__unit {
+  font-size: 0.8125rem;
+  color: var(--ink-dark-secondary);
+  margin-top: 0.2rem;
+}
+
+.shipment-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (min-width: 540px) {
+  .shipment-kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.shipment-kpi {
+  padding: 0.85rem;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.shipment-kpi__label {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--ink-dark-secondary);
+}
+
+.shipment-kpi__val {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.timeline {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.timeline-step {
+  display: grid;
+  grid-template-columns: 14px 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.timeline-step__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.24);
+  justify-self: center;
+}
+
+.timeline-step.is-done .timeline-step__dot {
+  background-color: var(--accent-green);
+}
+
+.timeline-step.is-current .timeline-step__dot {
+  background-color: var(--accent-blue-dark);
+  box-shadow: 0 0 0 4px rgba(41, 151, 255, 0.28);
+}
+
+.timeline-step__text {
+  color: var(--ink-dark-primary);
+}
+
+.timeline-step.is-pending .timeline-step__text {
+  color: var(--ink-dark-tertiary);
+}
+
+.timeline-step__time {
+  font-size: 0.75rem;
+  color: var(--ink-dark-secondary);
+}
+
+.pod-pill-bar {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background-color: rgba(48, 209, 88, 0.12);
+  border: 1px solid rgba(48, 209, 88, 0.26);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #b7f7c9;
+}
+
+/* --------------------------------------------------------------------------
+   5. Cotizador Rápido B2B (Apple Clean Light Surface)
+   -------------------------------------------------------------------------- */
+.quote-bento {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .quote-bento {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+}
+
+.quote-card {
+  background-color: var(--bg-light);
+  border-radius: var(--radius-xl);
+  padding: 2rem 1.5rem;
+  box-shadow: var(--shadow-subtle);
+}
+
+@media (min-width: 768px) {
+  .quote-card {
+    padding: 2.75rem;
+  }
+}
+
+.quote-feedback {
+  margin-top: 1.5rem;
+  padding: 1.35rem;
+  border-radius: var(--radius-md);
+  background-color: rgba(48, 209, 88, 0.1);
+  border: 1px solid rgba(48, 209, 88, 0.3);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.quote-feedback[hidden] {
+  display: none;
+}
+
+.quote-feedback__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  color: #135e28;
+}
+
+.quote-feedback__summary {
+  font-size: 0.875rem;
+  color: #164e27;
+}
+
+.quote-aside {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.whatsapp-tile {
+  background: linear-gradient(160deg, #161619 0%, #000000 100%);
+  color: #ffffff;
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.whatsapp-tile h3 {
+  color: #ffffff;
+  font-size: 1.375rem;
+  letter-spacing: -0.025em;
+}
+
+.whatsapp-tile p {
+  font-size: 0.9375rem;
+  color: var(--ink-dark-secondary);
+}
+
+.contact-tile {
+  background-color: var(--bg-light);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem 2rem;
+  display: grid;
+  gap: 1.15rem;
+}
+
+.contact-item__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-tertiary);
+}
+
+.contact-item__value {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+/* --------------------------------------------------------------------------
+   6. Apple-Style Minimalist Corporate Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  background-color: var(--bg-gray);
+  border-top: 1px solid var(--border-light);
+  padding-top: 3.5rem;
+  padding-bottom: 2.5rem;
+  font-size: 0.8125rem;
+  color: var(--ink-secondary);
+}
+
+.footer-grid {
+  display: grid;
+  gap: 2rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1.15fr;
+  }
+}
+
+.footer-desc {
+  margin-top: 0.85rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  max-width: 34ch;
+  color: var(--ink-secondary);
+}
+
+.footer-col__title {
+  font-weight: 600;
+  font-size: 0.78rem;
+  color: var(--ink-primary);
+  margin-bottom: 0.85rem;
+}
+
+.footer-links {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.footer-link {
+  font-size: 0.8125rem;
+  color: var(--ink-secondary);
+  text-align: left;
+}
+
+.footer-link:hover {
+  color: var(--ink-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-bottom {
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--ink-tertiary);
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+/* Smooth Apple Scroll Reveal */
+.js-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity var(--dur-slow) var(--ease-apple),
+              transform var(--dur-slow) var(--ease-apple);
+}
+
+.js-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

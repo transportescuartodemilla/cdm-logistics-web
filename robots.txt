@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Reemplazar con el dominio definitivo en producción
+Sitemap: https://www.cdmlogistics.com.mx/sitemap.xml

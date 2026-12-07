@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & Logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# Dependencies / Temp
+node_modules/
+dist/
+.cache/
