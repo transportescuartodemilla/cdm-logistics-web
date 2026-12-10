@@ -120,7 +120,7 @@ ol {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent-blue);
+  outline: 2px solid var(--accent-primary);
   outline-offset: 3px;
 }
 
@@ -210,12 +210,12 @@ ol {
   font-size: var(--text-sm);
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: var(--accent-blue);
+  color: var(--accent-primary-text);
   margin-bottom: 0.75rem;
 }
 
 .section--dark .eyebrow {
-  color: var(--accent-blue-dark);
+  color: var(--accent-primary-bright);
 }
 
 .lead {
@@ -230,16 +230,16 @@ ol {
   color: var(--ink-dark-secondary);
 }
 
-/* Apple Gradient Text Highlights */
+/* Brand Gradient Text Highlights */
 .text-gradient-light {
-  background: linear-gradient(180deg, #1d1d1f 0%, #434347 100%);
+  background: linear-gradient(180deg, #0b1b3d 0%, #1c356b 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .text-gradient-dark {
-  background: linear-gradient(135deg, #ffffff 10%, #a1a1a6 100%);
+  background: linear-gradient(135deg, #ffffff 15%, #c2cce0 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

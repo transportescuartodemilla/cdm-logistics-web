@@ -44,22 +44,25 @@
 }
 
 .btn--primary {
-  background-color: var(--accent-blue);
+  background-color: var(--accent-primary);
   color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(255, 85, 0, 0.26);
 }
 
 .btn--primary:hover {
-  background-color: var(--accent-blue-hover);
+  background-color: var(--accent-primary-hover);
+  box-shadow: 0 6px 20px rgba(255, 85, 0, 0.34);
 }
 
 .btn--outline {
   background-color: transparent;
-  color: var(--accent-blue);
-  border-color: var(--accent-blue);
+  color: var(--cdm-navy);
+  border-color: var(--cdm-navy);
 }
 
 .btn--outline:hover {
-  background-color: var(--accent-blue);
+  background-color: var(--cdm-navy);
   color: #ffffff;
 }
 
@@ -88,8 +91,8 @@
   align-items: center;
   gap: 0.25rem;
   font-size: 1.0625rem;
-  font-weight: 500;
-  color: var(--accent-blue);
+  font-weight: 600;
+  color: var(--accent-primary-text);
   transition: opacity var(--dur-fast) var(--ease-apple);
 }
 
@@ -107,7 +110,7 @@
 }
 
 .section--dark .apple-link {
-  color: var(--accent-blue-dark);
+  color: var(--accent-primary-bright);
 }
 
 /* Status Pill */
@@ -182,36 +185,24 @@
   min-width: 0;
 }
 
-.brand__mark {
-  width: 28px;
-  height: 28px;
-  flex-shrink: 0;
+.brand__logo-img {
+  display: block;
+  height: 38px;
+  width: auto;
+  object-fit: contain;
 }
 
-.brand__text {
-  display: flex;
-  align-items: baseline;
-  gap: 0.45rem;
+.brand__logo-img--footer {
+  height: 54px;
 }
 
-.brand__name {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.9375rem;
-  letter-spacing: -0.02em;
-  color: var(--ink-primary);
-}
+@media (min-width: 768px) {
+  .brand__logo-img {
+    height: 44px;
+  }
 
-.brand__sub {
-  display: none;
-  font-size: 0.75rem;
-  font-weight: 400;
-  color: var(--ink-secondary);
-}
-
-@media (min-width: 640px) {
-  .brand__sub {
-    display: inline;
+  .brand__logo-img--footer {
+    height: 58px;
   }
 }
 
@@ -228,15 +219,17 @@
 }
 
 .nav-link {
-  font-size: 0.78rem;
-  font-weight: 400;
-  color: var(--ink-primary);
-  opacity: 0.8;
-  transition: opacity var(--dur-fast) var(--ease-apple);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--cdm-navy);
+  opacity: 0.82;
+  transition: opacity var(--dur-fast) var(--ease-apple),
+              color var(--dur-fast) var(--ease-apple);
 }
 
 .nav-link:hover {
   opacity: 1;
+  color: var(--accent-primary-text);
 }
 
 .menu-toggle {
@@ -329,7 +322,7 @@
   grid-auto-columns: 1fr;
   padding: 4px;
   border-radius: var(--radius-pill);
-  background-color: rgba(0, 0, 0, 0.06);
+  background-color: rgba(11, 27, 61, 0.08);
   max-width: 100%;
 }
 
@@ -427,8 +420,8 @@
 .field__input:focus,
 .field__select:focus {
   outline: none;
-  border-color: var(--accent-blue);
-  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.16);
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 4px rgba(255, 85, 0, 0.16);
 }
 
 .field__input.is-invalid,

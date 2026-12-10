@@ -1,63 +1,75 @@
 /* ==========================================================================
-   CDM Logistics — Apple-Inspired Minimalist Design Tokens
-   SF Pro Typography · Pure Light / Soft Gray / Pitch Obsidian Contrast
+   CDM Logistics — Official Brand Palette + Apple Minimalist Design Tokens
+   Azul Marino (#0B1B3D) · Naranja Alta Visibilidad (#FF5500)
+   Blanco Puro (#FFFFFF) · Gris Técnico (#F2F4F7)
    ========================================================================== */
 
 :root {
-  /* Apple-Inspired Light Surfaces */
-  --bg-light: #ffffff;
-  --bg-gray: #f5f5f7;
-  --bg-gray-elevated: #fbfbfd;
+  /* Official CDM Brand Core Colors */
+  --cdm-navy: #0b1b3d;          /* Azul Marino — Pantone 281 C */
+  --cdm-navy-deep: #07122b;     /* Azul Marino Profundo para degradados */
+  --cdm-navy-card: #11244d;     /* Superficie Bento sobre Azul Marino */
+  --cdm-navy-hover: #172f61;    /* Estado hover sobre Azul Marino */
+  --cdm-orange: #ff5500;        /* Naranja Alta Visibilidad — Pantone 1655 C */
+  --cdm-orange-hover: #e04a00;  /* Naranja hover / contraste texto */
+  --cdm-orange-text: #d94800;   /* Naranja de alta legibilidad sobre fondo claro */
+  --cdm-white: #ffffff;         /* Blanco Puro */
+  --cdm-gray: #f2f4f7;          /* Gris Técnico */
 
-  /* Apple-Inspired Dark Showcase Surfaces */
-  --bg-dark: #000000;
-  --bg-dark-elevated: #111114;
-  --bg-dark-card: #161619;
-  --bg-dark-card-hover: #1d1d22;
+  /* Light Surfaces */
+  --bg-light: var(--cdm-white);
+  --bg-gray: var(--cdm-gray);
+  --bg-gray-elevated: #f8f9fb;
+
+  /* Dark Showcase Surfaces (Azul Marino Corporativo) */
+  --bg-dark: var(--cdm-navy);
+  --bg-dark-elevated: var(--cdm-navy-deep);
+  --bg-dark-card: var(--cdm-navy-card);
+  --bg-dark-card-hover: var(--cdm-navy-hover);
 
   /* Typography Ink Hierarchy */
-  --ink-primary: #1d1d1f;
-  --ink-secondary: #6e6e73;
-  --ink-tertiary: #86868b;
-  --ink-dark-primary: #f5f5f7;
-  --ink-dark-secondary: #a1a1a6;
-  --ink-dark-tertiary: #6e6e73;
+  --ink-primary: var(--cdm-navy);
+  --ink-secondary: #475467;
+  --ink-tertiary: #667085;
+  --ink-dark-primary: var(--cdm-white);
+  --ink-dark-secondary: #c2cce0;
+  --ink-dark-tertiary: #8494b5;
 
-  /* Signature Action & Telemetry Accents */
-  --accent-blue: #0071e3;
-  --accent-blue-hover: #0077ed;
-  --accent-blue-dark: #2997ff;
-  --accent-blue-soft: rgba(0, 113, 227, 0.1);
-  --accent-cdm: #ff5c28;
-  --accent-green: #30d158;
-  --accent-green-ink: #1d8a3a;
+  /* Action & Telemetry Accents */
+  --accent-primary: var(--cdm-orange);
+  --accent-primary-hover: var(--cdm-orange-hover);
+  --accent-primary-text: var(--cdm-orange-text);
+  --accent-primary-bright: #ff7029;
+  --accent-primary-soft: rgba(255, 85, 0, 0.12);
+  --accent-green: #22c55e;
+  --accent-green-ink: #15803d;
   --accent-whatsapp: #18a957;
   --accent-whatsapp-hover: #14934b;
 
   /* Hairline Borders */
-  --border-light: rgba(0, 0, 0, 0.08);
-  --border-light-strong: rgba(0, 0, 0, 0.16);
+  --border-light: rgba(11, 27, 61, 0.08);
+  --border-light-strong: rgba(11, 27, 61, 0.16);
   --border-dark: rgba(255, 255, 255, 0.12);
-  --border-dark-strong: rgba(255, 255, 255, 0.22);
+  --border-dark-strong: rgba(255, 255, 255, 0.24);
 
   /* Typography — Native SF Pro on macOS/iOS, Inter fallback everywhere else */
   --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', sans-serif;
   --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', sans-serif;
 
   /* Fluid Monumental Type Scale */
-  --text-xs: 0.75rem;      /* 12px */
-  --text-sm: 0.875rem;     /* 14px */
-  --text-base: 1.0625rem;  /* 17px — Apple body standard */
-  --text-lg: 1.25rem;      /* 20px */
-  --text-xl: 1.5rem;       /* 24px */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
   --text-2xl: clamp(1.75rem, 2.8vw, 2.25rem);
   --text-3xl: clamp(2.125rem, 4.2vw, 3.5rem);
-  --text-hero: clamp(2.5rem, 5.8vw, 4.75rem);
+  --text-hero: clamp(2.5rem, 5.6vw, 4.65rem);
 
   /* Layout */
   --container-max: 1120px;
   --container-wide: 1240px;
-  --nav-height: 52px;
+  --nav-height: 64px;
   --mobile-dock-space: 86px;
 
   /* Apple Bento Radii */
@@ -68,9 +80,9 @@
   --radius-pill: 9999px;
 
   /* Subtle Optical Elevation */
-  --shadow-subtle: 0 4px 24px rgba(0, 0, 0, 0.04);
-  --shadow-stage: 0 24px 64px -16px rgba(0, 0, 0, 0.16);
-  --shadow-dock: 0 12px 36px rgba(0, 0, 0, 0.16);
+  --shadow-subtle: 0 4px 24px rgba(11, 27, 61, 0.05);
+  --shadow-stage: 0 24px 64px -16px rgba(11, 27, 61, 0.22);
+  --shadow-dock: 0 12px 36px rgba(11, 27, 61, 0.18);
 
   /* Apple Motion Curves */
   --ease-apple: cubic-bezier(0.28, 0.11, 0.32, 1);

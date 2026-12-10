@@ -43,10 +43,10 @@
 }
 
 .hero__eyebrow-dot {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
-  background-color: var(--accent-cdm);
+  background-color: var(--cdm-orange);
 }
 
 .hero__title {
@@ -86,7 +86,7 @@
   position: relative;
   border-radius: var(--radius-xl);
   overflow: hidden;
-  background-color: #09090b;
+  background-color: var(--cdm-navy);
   box-shadow: var(--shadow-stage);
   aspect-ratio: 16 / 9;
   transform: scale(var(--hero-scale, 1));
@@ -120,8 +120,8 @@
   gap: 0.75rem;
   padding: 0.9rem 1.15rem;
   border-radius: var(--radius-md);
-  background-color: #161619;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: var(--cdm-navy);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   color: #ffffff;
 }
 
@@ -134,10 +134,10 @@
     bottom: 1.75rem;
     padding: 0.95rem 1.4rem;
     border-radius: var(--radius-pill);
-    background-color: rgba(20, 20, 24, 0.64);
+    background-color: rgba(11, 27, 61, 0.78);
     backdrop-filter: saturate(180%) blur(20px);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.18);
   }
 }
 
@@ -329,7 +329,7 @@
 .mile-bento__kicker {
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--accent-blue);
+  color: var(--accent-primary-text);
   margin-bottom: 0.5rem;
   display: block;
 }
@@ -363,7 +363,7 @@
 .mile-bullet svg {
   flex-shrink: 0;
   margin-top: 3px;
-  color: var(--accent-blue);
+  color: var(--cdm-orange);
 }
 
 .mile-bento__footer {
@@ -540,13 +540,13 @@
 }
 
 /* --------------------------------------------------------------------------
-   3. Cobertura y Rutas (Pitch-Black Apple Keynote Stage)
+   3. Cobertura y Rutas (Azul Marino Corporativo Keynote Stage)
    -------------------------------------------------------------------------- */
 .coverage-stage {
   position: relative;
   background:
-    radial-gradient(ellipse 65% 45% at 50% 0%, rgba(0, 113, 227, 0.16) 0%, transparent 70%),
-    #000000;
+    radial-gradient(ellipse 65% 45% at 50% 0%, rgba(255, 85, 0, 0.16) 0%, transparent 68%),
+    linear-gradient(180deg, #0b1b3d 0%, #07122b 100%);
 }
 
 .coverage-bento {
@@ -580,8 +580,8 @@
 
 .map-canvas {
   border-radius: var(--radius-lg);
-  background: radial-gradient(circle at 60% 60%, #141926 0%, #09090c 100%);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: radial-gradient(circle at 60% 60%, #132959 0%, #07122b 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   padding: 1rem;
 }
 
@@ -592,7 +592,7 @@
 
 .route-path {
   fill: none;
-  stroke: rgba(255, 255, 255, 0.18);
+  stroke: rgba(255, 255, 255, 0.22);
   stroke-width: 2;
   stroke-dasharray: 4 6;
   transition: stroke var(--dur-base) var(--ease-apple),
@@ -600,10 +600,10 @@
 }
 
 .route-path.is-active {
-  stroke: #2997ff;
-  stroke-width: 3.25;
+  stroke: #ff5500;
+  stroke-width: 3.4;
   stroke-dasharray: none;
-  filter: drop-shadow(0 0 8px rgba(41, 151, 255, 0.65));
+  filter: drop-shadow(0 0 10px rgba(255, 85, 0, 0.72));
 }
 
 .map-node {
@@ -611,27 +611,27 @@
 }
 
 .map-node__pulse {
-  fill: rgba(41, 151, 255, 0.22);
+  fill: rgba(255, 85, 0, 0.22);
 }
 
 .map-node.is-active .map-node__pulse {
-  fill: rgba(255, 92, 40, 0.32);
+  fill: rgba(255, 85, 0, 0.36);
 }
 
 .map-node__dot {
   fill: #ffffff;
-  stroke: #000000;
-  stroke-width: 2;
+  stroke: #0b1b3d;
+  stroke-width: 2.2;
   transition: fill var(--dur-fast) var(--ease-apple);
 }
 
 .map-node.is-active .map-node__dot,
 .map-node:hover .map-node__dot {
-  fill: #ff5c28;
+  fill: #ff5500;
 }
 
 .map-node__label {
-  fill: #a1a1a6;
+  fill: #c2cce0;
   font-family: var(--font-display);
   font-size: 11px;
   font-weight: 500;
@@ -696,7 +696,7 @@
 
 .hub-tile.is-active {
   background-color: var(--bg-dark-card-hover);
-  border-color: var(--accent-blue-dark);
+  border-color: var(--cdm-orange);
 }
 
 .hub-tile__top {
@@ -744,11 +744,11 @@
 }
 
 /* --------------------------------------------------------------------------
-   4. Tecnología y Rastreo (Dark Obsidian + Studio Showcase + Live Console)
+   4. Tecnología y Rastreo (Azul Marino Profundo + Studio Showcase + Consola)
    -------------------------------------------------------------------------- */
 .tech-stage {
-  background-color: #08080a;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: #07122b;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .tech-bento {
@@ -860,7 +860,7 @@
 
 /* Apple-Style Live Telemetry & POD Console */
 .tracking-console {
-  background: linear-gradient(180deg, #17171b 0%, #111114 100%);
+  background: linear-gradient(180deg, #122652 0%, #0b1b3d 100%);
   border: 1px solid var(--border-dark);
   border-radius: var(--radius-xl);
   padding: 1.75rem;
@@ -900,7 +900,7 @@
 
 .tracking-search__input:focus {
   outline: none;
-  border-color: var(--accent-blue-dark);
+  border-color: var(--cdm-orange);
 }
 
 .tracking-samples {
@@ -929,7 +929,7 @@
 
 .sample-chip:hover,
 .sample-chip.is-active {
-  background-color: var(--accent-blue);
+  background-color: var(--cdm-orange);
   color: #ffffff;
 }
 
@@ -1029,8 +1029,8 @@
 }
 
 .timeline-step.is-current .timeline-step__dot {
-  background-color: var(--accent-blue-dark);
-  box-shadow: 0 0 0 4px rgba(41, 151, 255, 0.28);
+  background-color: var(--cdm-orange);
+  box-shadow: 0 0 0 4px rgba(255, 85, 0, 0.32);
 }
 
 .timeline-step__text {
@@ -1120,7 +1120,7 @@
 }
 
 .whatsapp-tile {
-  background: linear-gradient(160deg, #161619 0%, #000000 100%);
+  background: linear-gradient(160deg, #11244d 0%, #0b1b3d 100%);
   color: #ffffff;
   border-radius: var(--radius-xl);
   padding: 2rem;
