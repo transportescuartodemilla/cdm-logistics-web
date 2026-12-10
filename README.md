@@ -34,7 +34,9 @@ Sitio web corporativo y landing page B2B de **Transportes Cuarto de Milla / CDM 
 │   ├── quote-form.js        # Validación de cotizador B2B y enlace WhatsApp
 │   └── main.js              # Menú móvil, efecto scroll y modales legales
 └── assets/
-    ├── favicon.svg
+    ├── logo-cdm.png         # Logotipo oficial CDM (transparente)
+    ├── favicon-cdm.png      # Favicon oficial del navegador
+    ├── apple-touch-icon.png # Ícono para pantalla de inicio iOS/macOS
     ├── images/              # Fotografías editoriales optimizadas
     └── logos/               # Logotipos oficiales de clientes (SVG/PNG)
 ```
